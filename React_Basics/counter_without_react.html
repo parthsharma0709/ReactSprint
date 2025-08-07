@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="counter()" id="btn">Counter 0</button>
+</body>
+<script>
+    function counter(){
+        const currentValue=document.getElementById("btn").innerHTML;
+        const value=currentValue.split(" ")[1]; // returns an array as [Counter,0] and value is the 1st index of this array which is 0.
+        const newValue=parseInt(value)+1;
+        document.getElementById("btn").innerHTML="Counter " + newValue;
+    }
+</script>
+</html>

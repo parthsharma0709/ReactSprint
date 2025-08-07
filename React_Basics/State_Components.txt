@@ -1,0 +1,6 @@
+STATE: An object that represents the current state of the app. It represents the dyanmic thing in your app (things that change) 
+for example : the value of counter
+
+COMPONENT: How a DOM elements should render , given a state . It is a reusable , dynamic,HTML snippet that changes given the state.
+
+You usually have to define all ur components once and then all u have to do is the update ur app. React takes care of re-rendering ur app.
